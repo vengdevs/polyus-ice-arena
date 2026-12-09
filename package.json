@@ -1,0 +1,11 @@
+{
+  "name": "polyus-ice-booking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Одностраничный сайт бронирования билетов на лёд и проката коньков — ледовая арена «Полюс»",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/",
+    "serve": "python3 -m http.server 8000"
+  }
+}
